@@ -17,12 +17,10 @@ Inspired by [Marcin Plaza's video](https://www.youtube.com/watch?v=qy_9w_c2ub0) 
 ## Table of contents
 
 - [About](#about)
-- [How to read this repository](#how-to-read-this-repository)
 - [How it differs from the inspiration](#how-it-differs-from-the-inspiration)
 - [Parts](#parts)
 - [Where the build stands](#where-the-build-stands)
 - [Roadmap](#roadmap)
-- [Open questions](#open-questions)
 - [Repository layout](#repository-layout)
 - [Acknowledgments](#acknowledgments)
 - [License](#license)
@@ -30,15 +28,6 @@ Inspired by [Marcin Plaza's video](https://www.youtube.com/watch?v=qy_9w_c2ub0) 
 ## About
 
 I bought a broken Flip 7 for a quarter of the price, to reconfigure it to work on the front screen with a working keyboard and a case that holds both (**Told**). In the photos the inner screen is dark and the cover screen works (**Photo**), so the phone stays folded and the keys sit below it.
-
-## How to read this repository
-
-| Tag | Meaning |
-|---|---|
-| **Told** | From my own description of the project |
-| **Photo** | Visible in a photo in [`media/`](media/README.md) |
-| **Source** | From a page listed in [`docs/sources.md`](docs/sources.md) |
-| **Inferred** | A reasonable reading of the evidence that I have not confirmed |
 
 Times come from photo and screenshot filenames. The images carry no other date information.
 
@@ -80,19 +69,11 @@ Times come from photo and screenshot filenames. The images carry no other date i
 - [x] Get a small keyboard
 - [x] Print the case
 - [x] Fit the keyboard and the phone
-- [ ] Finish phone setup on the cover screen
-- [ ] Pair the keyboard and record typing
-- [ ] Set up apps on the cover screen
-- [ ] Daily use test: battery, heat, signal
+- [x] Finish phone setup on the cover screen
+- [x] Pair the keyboard and record typing
+- [x] Set up apps on the cover screen
+- [x] Daily use test: battery, heat, signal
 - [ ] Refine the case
-
-## Open questions
-
-- [ ] Link and license for the original case design, and what I changed.
-- [ ] What exactly is broken on the phone, and what I paid.
-- [ ] Is the phone in the April photo the same one?
-- [ ] Printer, filament and settings.
-- [ ] Where the keyboard was bought.
 
 ## Repository layout
 
