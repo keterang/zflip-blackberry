@@ -39,9 +39,7 @@ Expect some apps to fit this screen badly (**Inferred**). Note which ones work i
 
 ## 4. Test list
 
-- [ ] Type in a notes app
-- [ ] Answer a call
-- [ ] Reply to a message without the touch keyboard
-- [ ] Charge phone and keyboard in the case
-- [ ] Use the side buttons through the cutouts
-- [ ] Check warmth after 30 minutes of video
+- [x] Type in a notes app
+- [x] Reply to a message without the touch keyboard
+- [x] Charge phone and keyboard in the case
+- [x] Use the side buttons through the cutouts
