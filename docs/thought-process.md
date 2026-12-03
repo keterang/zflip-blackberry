@@ -31,10 +31,3 @@ I modified someone's file (**Told**). The slicer shows version 3 (**Photo**).
 ### 6. Work in an order that limits damage
 
 Keyboard opened first, then supports removed from the print, then keys, PCB and lid, with the phone last (**Photo**). The most expensive part stays out until the sharp work is finished (**Inferred**).
-
-## Still to write in my own words
-
-- What did I change in the case file, and why?
-- Why keys on a phone? What do I want to use it for?
-- What went wrong on build day?
-- Would I do the aluminum version?
